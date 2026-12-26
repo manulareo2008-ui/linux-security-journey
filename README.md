@@ -23,6 +23,7 @@ Networking:
 Web Security:
 - [SQL injection](web-security/01-sql-injection.md)
 - [Stored XSS](web-security/02-stored-xss.md)
+- [IDOR](web-security/03-idor.md)
 
 ## Note
 This repository follows a basic rule: I never expose any password or solution to a level, I only talk about the concepts and the commands.
